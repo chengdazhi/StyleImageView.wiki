@@ -65,6 +65,7 @@ styleImageView.getContrast();
 styleImageView.getSaturation();
 styleImageView.isAnimationEnabled();
 styleImageView.getAnimationDuration();
+
 //get the current bitmap. You may specify the width and height, use the drawable's or view's size when not specified
 styleImageView.getBitmap([int width, int height]); 
 
@@ -73,19 +74,27 @@ styleImageView.getBitmap([int width, int height]);
 styleImageView.setMode(int Style.Mode.*);
 styleImageView.setBrightness(int brightness);
 styleImageView.setContrast(float contrast);
+
 //Calling this method automatically set mode to SATURATION
 styleImageView.setSaturation(float saturation);
-//you must pass duration. You may choose to pass an interpolator. You need to call this when setting a new duration.
+
+//you must pass duration. You may choose to pass an interpolator.
+//You need to call this when setting a new duration.
 styleImageView.enableAnimation(long duration[, Interpolator interpolator]); 
+
 //turn off animation. Will automatically set duration to 0 and interpolator to null.
 styleImageView.disableAnimation(); 
+
 styleImageView.updateStyle(); //update UI
+
 //clears all effects. Will set mode to NONE and saturation to 1.0. Won't reset other properties like brightness.
 styleImageView.clearStyle();
+
 //sets a listener for animations. If animation is not enabled, then listener's methods will not be called.
 //listener will receive callbacks when animation starts, updates or ends.
 //If listener is previously set, calling this will clear the last one.
 styleImageView.setAnimationListener(Styler.AnimationListener listener);
+
 //removes animation listener, returns the listener removed.
 styleImageView.removeAnimationListener();
 ```
@@ -93,6 +102,20 @@ styleImageView.removeAnimationListener();
 ### Styler使用方式
 
 Styler can operate on ImageViews, Views, Drawables and Bitmaps. For Bitmaps it only provides static, instant methods. For others it eventually operates on Drawables. Each Styler operates on one View or Drawable, you can't reset drawable source once it's constructed.
+
+**Sample**
+
+```java
+ImageView imageView = findViewById(R.id.image);
+Styler styler = new Styler.Builder(imageView, Styler.Mode.TECHNICOLOR)
+        .enableAnimation(1000L)
+        .build();
+
+styler.updateUI(); //update the image to technicolor
+
+//set the mode and brightness then update
+styler.setMode(Styler.Mode.BLACK_AND_WHITE).setBrightness(100).updateUI(); 
+```
 
 **Initialization**
 
