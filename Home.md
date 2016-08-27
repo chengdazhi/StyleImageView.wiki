@@ -1,10 +1,43 @@
 # StyleImageView Wiki
 
-This library can set the style of ImageView/View background/Drawable/Bitmap and also brightness & contrast. This library now supports 10 different styles, you can check them out below. You can enable animation, and choose to set Interpolators and Listeners. You can acquire the Bitmap of ImageView/View/Drawable after style is set.
+![gif_sample](./images/style_sample.gif)
+
+StyleImageView can set the style of ImageView/View background/Drawable/Bitmap and also brightness & contrast. This library now supports 10 different styles, you can check them out below. You can enable animation, and choose to set Interpolators and Listeners. You can acquire the Bitmap of ImageView/View/Drawable after style is set.
 
 If you only need to operate ImageViews, you can use the **StyleImageView** class. You can specify attributes from layout file. If you are already using custom ImageViews, or you want to operate on View's background, or any Drawable or Bitmap, you can use the **Styler** class.
 
 **Note that this library uses ColorFilter to achieve effects. If you are using ColorFilter in your project, this may cause conflicts.**
+
+## Try Sample
+
+You can go to [chengdazhi.com/styleimageview](http://chengdazhi.com/styleimageview) to download sample APK file or scan this QR code:
+
+![qr](./images/style_image_view_qr.png)
+
+## Feature
+
+StyleImageView supports 10 styles as follow. Note that you can set brightness and contrast on top of them. Example of Saturation mode is not listed, since this mode needs a saturation input.
+
+| Modes           | Sea Shore | Boat and Houses |
+| --------------- | --------- | --------------- |
+| Original        | ![sea_original](./images/sea_original.png) | ![boat_original](./images/boat_original.png) |
+| Grey Scale      | ![sea_grey_scale](./images/sea_grey_scale.png) | ![boat_grey_scale](./images/boat_grey_scale.png) |
+| Invert          | ![sea_invert](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_invert.png) | ![boat_invert](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_invert.png) |
+| RGB to BGR      | ![sea_rgb_to_bgr](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_rgb_to_bgr.png) | ![boat_rgb_to_bgr](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_rgb_to_bgr.png) |
+| Sepia           | ![sea_sepia](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_sepia.png) | ![boat_sepia](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_sepia.png) |
+| Black & White   | ![sea_black_and_white](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_black_and_white.png) | ![boat_black_and_white](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_black_and_white.png) |
+| Bright          | ![sea_bright](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_bright.png) | ![boat_bright](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_bright.png) |
+| Vintage Pinhole | ![sea_vintage_pinhole](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_vintage_pinhole.png) | ![boat_vintage_pinhole](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_vintage_pinhole.png) |
+| Kodachrome      | ![sea_kodachrome](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_kodachrome.png) | ![boat_kodachrome](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_kodachrome.png) |
+| Technicolor     | ![sea_technicolor](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_technicolor.png) | ![boat_technicolor](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_technicolor.png) |
+
+Some combinations I recommend:
+
+* Invert + (150 brightness) + (2.0F contrast)
+* Sepia + (-100 brightness) + (2.0F contrast)
+* Kodachrome + (-75 brightness) + (1.6F contrast)
+
+**Try out the sample to find out more!**
 
 ## Usage 
 
