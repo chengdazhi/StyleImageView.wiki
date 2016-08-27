@@ -1,6 +1,6 @@
 # StyleImageView Wiki
 
-![gif_sample](./images/style_sample.gif)
+![gif_sample](https://github.com/chengdazhi/StyleImageView/blob/master/images/style_sample.gif)
 
 StyleImageView can set the style of ImageView/View background/Drawable/Bitmap and also brightness & contrast. This library now supports 10 different styles, you can check them out below. You can enable animation, and choose to set Interpolators and Listeners. You can acquire the Bitmap of ImageView/View/Drawable after style is set.
 
@@ -12,7 +12,7 @@ If you only need to operate ImageViews, you can use the **StyleImageView** class
 
 You can go to [chengdazhi.com/styleimageview](http://chengdazhi.com/styleimageview) to download sample APK file or scan this QR code:
 
-![qr](./images/style_image_view_qr.png)
+![qr](https://github.com/chengdazhi/StyleImageView/blob/master/images/style_image_view_qr.png)
 
 ## Feature
 
@@ -20,16 +20,16 @@ StyleImageView supports 10 styles as follow. Note that you can set brightness an
 
 | Modes           | Sea Shore | Boat and Houses |
 | --------------- | --------- | --------------- |
-| Original        | ![sea_original](./images/sea_original.png) | ![boat_original](./images/boat_original.png) |
-| Grey Scale      | ![sea_grey_scale](./images/sea_grey_scale.png) | ![boat_grey_scale](./images/boat_grey_scale.png) |
-| Invert          | ![sea_invert](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_invert.png) | ![boat_invert](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_invert.png) |
-| RGB to BGR      | ![sea_rgb_to_bgr](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_rgb_to_bgr.png) | ![boat_rgb_to_bgr](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_rgb_to_bgr.png) |
-| Sepia           | ![sea_sepia](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_sepia.png) | ![boat_sepia](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_sepia.png) |
-| Black & White   | ![sea_black_and_white](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_black_and_white.png) | ![boat_black_and_white](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_black_and_white.png) |
-| Bright          | ![sea_bright](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_bright.png) | ![boat_bright](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_bright.png) |
-| Vintage Pinhole | ![sea_vintage_pinhole](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_vintage_pinhole.png) | ![boat_vintage_pinhole](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_vintage_pinhole.png) |
-| Kodachrome      | ![sea_kodachrome](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_kodachrome.png) | ![boat_kodachrome](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_kodachrome.png) |
-| Technicolor     | ![sea_technicolor](https://github.com/chengdazhi/StyleImageView/tree/master/images/sea_technicolor.png) | ![boat_technicolor](https://github.com/chengdazhi/StyleImageView/tree/master/images/boat_technicolor.png) |
+| Original        | ![sea_original](https://github.com/chengdazhi/StyleImageView/blob/master/images/sea_original.png) | ![boat_original](https://github.com/chengdazhi/StyleImageView/blob/master/images/boat_original.png) |
+| Grey Scale      | ![sea_grey_scale](https://github.com/chengdazhi/StyleImageView/blob/master/images/sea_grey_scale.png) | ![boat_grey_scale](https://github.com/chengdazhi/StyleImageView/blob/master/images/boat_grey_scale.png) |
+| Invert          | ![sea_invert](https://github.com/chengdazhi/StyleImageView/blob/master/images/sea_invert.png) | ![boat_invert](https://github.com/chengdazhi/StyleImageView/blob/master/images/boat_invert.png) |
+| RGB to BGR      | ![sea_rgb_to_bgr](https://github.com/chengdazhi/StyleImageView/blob/master/images/sea_rgb_to_bgr.png) | ![boat_rgb_to_bgr](https://github.com/chengdazhi/StyleImageView/blob/master/images/boat_rgb_to_bgr.png) |
+| Sepia           | ![sea_sepia](https://github.com/chengdazhi/StyleImageView/blob/master/images/sea_sepia.png) | ![boat_sepia](https://github.com/chengdazhi/StyleImageView/blob/master/images/boat_sepia.png) |
+| Black & White   | ![sea_black_and_white](https://github.com/chengdazhi/StyleImageView/blob/master/images/sea_black_and_white.png) | ![boat_black_and_white](https://github.com/chengdazhi/StyleImageView/blob/master/images/boat_black_and_white.png) |
+| Bright          | ![sea_bright](https://github.com/chengdazhi/StyleImageView/blob/master/images/sea_bright.png) | ![boat_bright](https://github.com/chengdazhi/StyleImageView/blob/master/images/boat_bright.png) |
+| Vintage Pinhole | ![sea_vintage_pinhole](https://github.com/chengdazhi/StyleImageView/blob/master/images/sea_vintage_pinhole.png) | ![boat_vintage_pinhole](https://github.com/chengdazhi/StyleImageView/blob/master/images/boat_vintage_pinhole.png) |
+| Kodachrome      | ![sea_kodachrome](https://github.com/chengdazhi/StyleImageView/blob/master/images/sea_kodachrome.png) | ![boat_kodachrome](https://github.com/chengdazhi/StyleImageView/blob/master/images/boat_kodachrome.png) |
+| Technicolor     | ![sea_technicolor](https://github.com/chengdazhi/StyleImageView/blob/master/images/sea_technicolor.png) | ![boat_technicolor](https://github.com/chengdazhi/StyleImageView/blob/master/images/boat_technicolor.png) |
 
 Some combinations I recommend:
 
