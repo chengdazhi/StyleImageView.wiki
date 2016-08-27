@@ -137,16 +137,21 @@ Styler.Builder builder = new Styler.Builder(View|ImageView|Drawable, mode);
 //setters
 //turn on animation. Must pass duration, interpolator is optional.
 builder.enableAnimation(long animationDuration[, Interpolator interpolator]);
+
 //turn off animation. Automatically reset duration to 0 and interpolator to null.
 builder.disableAnimation();
+
 builder.setBrightness(int brightness);
 builder.setContrast(float contrast);
+
 //automatically sets the mode to SATURATION
 builder.setSaturation(float saturation);
+
 //sets a listener for animations. If animation is not enabled, then listener's methods will not be called.
 //listener will receive callbacks when animation starts, updates or ends.
 //If listener is previously set, calling this will clear the last one.
 builder.setAnimationListener(Styler.AnimationListener listener);
+
 //constructs Styler object
 builder.build();
 ```
@@ -169,9 +174,11 @@ Styler.addStyleToBitmap(Context context, Bitmap bitmap, int mode[, int brightnes
 ```java
 //three callbacks
 onAnimationStart();//called when animation starts
+
 //called when animation updates. TimeFraction refers to time progress, and progress refers to actual animation progress.
 //When interpolator is not set or is LinearInterpolator, these two params are always the same.
 //Progress is calculated by Interpolator based on timeFraction
 onAnimationUpdate(float timeFraction, float progress);
+
 onAnimationEnd();//called when animation ends
 ```
