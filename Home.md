@@ -157,14 +157,18 @@ styler.setMode(Styler.Mode.BLACK_AND_WHITE).setBrightness(100).updateUI();
 
 Styler doesn't have a public constructor. You must use Styler.Builder class to build a Styler.
 
+general sample
 ```java
-//general sample
 ImageView imageView = (ImageView) this.findViewById(R.id.image);
 Styler styler = new Styler.Builder(imageView, Styler.Mode.SEPIA)
         .enableAnimation(500L)
         .setContrast(1.5F)
         .build();
+```
 
+Methods of Styler.Builder
+
+```java
 //Styler.Builder contructor, you can pass in ImageViews/Views/Drawables
 //Please refer to source code if you want to know the specifics of how Styler operates.
 //note that you can't set View|ImageView|Drawable and mode again later
