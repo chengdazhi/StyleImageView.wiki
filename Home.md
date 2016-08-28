@@ -100,6 +100,7 @@ styleImageView.getContrast();
 styleImageView.getSaturation();
 styleImageView.isAnimationEnabled();
 styleImageView.getAnimationDuration();
+styleImageView.getAnimationListener();
 
 //get the current bitmap. You may specify the width and height, use the drawable's or view's size when not specified
 styleImageView.getBitmap([int width, int height]); 
