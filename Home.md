@@ -64,7 +64,7 @@ Some combinations I recommend:
 * EnableAnimation: when set to false, animation duration is automatically set to 0. Always specify duration when turning animation on. False by default.
 * AnimationDuration: 0 by default.
 
-**Note that Saturation is a mode, so you can't set saturation on other modes. When setSaturation() is called, mode will be automatically set to SATURATION. Simply setting the mode to SATURATION but not setting saturation value will have no effect. If you specify saturation in xml but mode is not saturation, things will break.**
+**Note that Saturation is a mode, so you can't set saturation on other modes. When setSaturation() is called, mode will be automatically set to SATURATION. Simply setting the mode to SATURATION but not setting saturation value will have no effect. If you specify saturation in xml but mode is not saturation, you will get an IllegalStateException.**
 
 **Please refer to source code for details.**
 
@@ -79,7 +79,7 @@ Some combinations I recommend:
 * enable_animation：boolean, false by defualt
 * animation_duration：int, 0 by default, cast to long in Java code.
 
-**Note that if you set the animation_duration but didn't set enable_animation to be true, things will break.**
+**Note that if you set the animation_duration but didn't set enable_animation to be true, you will get an IllegalStateException.**
 
 **Java usage**
 
