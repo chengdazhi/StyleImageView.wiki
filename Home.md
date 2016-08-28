@@ -14,6 +14,8 @@ You can go to [chengdazhi.com/styleimageview](http://chengdazhi.com/styleimagevi
 
 ![qr](https://github.com/chengdazhi/StyleImageView/blob/master/images/style_image_view_qr.png)
 
+In the sample project, the style_image_view_test module shows how to use StyleImageViews. The styler_test module shows how to use Stylers to change ImageViews. It's similar to the way Stylers work with Views and Drawables. If you want to operate on Bitmaps, please refer to the Usage part below.
+
 ## Feature
 
 StyleImageView supports 10 styles as follow. Note that you can set brightness and contrast on top of them. Example of Saturation mode is not listed, since this mode needs a saturation input.
