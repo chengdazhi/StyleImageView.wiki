@@ -1,5 +1,3 @@
-# StyleImageView Wiki
-
 ![gif_sample](https://github.com/chengdazhi/StyleImageView/blob/master/images/style_sample.gif)
 
 StyleImageView can set the style of ImageView/View background/Drawable/Bitmap and also brightness & contrast. This library now supports 10 different styles, you can check them out below. You can enable animation, and choose to set Interpolators and Listeners. You can acquire the Bitmap of ImageView/View/Drawable after style is set.
