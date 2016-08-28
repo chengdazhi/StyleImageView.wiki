@@ -204,6 +204,7 @@ styler.getDrawable();
 
 //static methods to operate on bitmaps
 //brightness, contrast, saturation are optional, refer to default values stated above if you don't want to set them all.
+//if mode is not SATURATION, and saturation != 1.0, because saturation is an individual mode, you will get an IllegalArgumentException.
 Styler.addStyleToBitmap(Context context, Bitmap bitmap, int mode[, int brightness, float contrast, float saturation]);
 ```
 
