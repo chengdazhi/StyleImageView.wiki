@@ -133,7 +133,7 @@ styleImageView.setAnimationListener(Styler.AnimationListener listener);
 styleImageView.removeAnimationListener();
 ```
 
-### Styler使用方式
+### Styler Usage
 
 Styler can operate on ImageViews, Views, Drawables and Bitmaps. For Bitmaps it only provides static, instant methods. For others it eventually operates on Drawables. Each Styler operates on one View or Drawable, you can't reset drawable source once it's constructed.
 
